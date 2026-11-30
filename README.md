@@ -43,12 +43,27 @@ My name is Alberto (₿erto) Septien. Full Stack Señor (not senior) Dev | Photo
    <a href="https://store.arduino.cc/?gclid=Cj0KCQjw2eilBhCCARIsAG0Pf8uueBifykWcsSS4LPESeGQfxGVKJYnzV7bz471XfknQJy_1VINVWM8aAkLtEALw_wcB" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" width="36" height="36" alt="Arduino" />
   </a>
+  <a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer" title="Rust">
+    <img src="https://doc.rust-lang.org/static.files/rust-logo-9a9549ea.svg" width="36" height="36" alt="Rust" />
+  </a>
 </p>
 
 ### AI APIs + AI Integrations / Bots and Automations
 <p align="left">
   <a href="https://www.openai.com/" target="_blank" rel="noreferrer" title="OpenAI">
-    <img src="https://kefpobtqhbzqhtqtused.supabase.co/storage/v1/object/public/cdn/openai-svgrepo-com.svg?t=2024-09-20T02%3A09%3A06.295Z" width="36" height="36" alt="OpenAI" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/openai.png" />
+      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/openai.png" width="36" height="36" alt="OpenAI" />
+    </picture>
+  </a>
+  <a href="https://www.anthropic.com/" target="_blank" rel="noreferrer" title="Anthropic">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/anthropic.png" />
+      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/anthropic.png" width="36" height="36" alt="Anthropic" />
+    </picture>
+  </a>
+  <a href="https://www.deepseek.com/" target="_blank" rel="noreferrer" title="DeepSeek">
+    <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/deepseek-color.svg" width="36" height="36" alt="DeepSeek" />
   </a>
   <!-- Add more AI-related icons here if desired -->
 </p>
@@ -112,6 +127,20 @@ My name is Alberto (₿erto) Septien. Full Stack Señor (not senior) Dev | Photo
   </a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" />
+  </a>
+</p>
+
+### DevOps / CI/CD
+<p align="left">
+  <a href="https://www.harness.io/" target="_blank" rel="noreferrer" title="Harness">
+    <img src="https://cdn.prod.website-files.com/6222ca42ea87e1bd1aa1d10c/62245acc1b2f1040941f0d8f_webclip.png" width="36" height="36" alt="Harness" />
+  </a>
+</p>
+
+### Embedded
+<p align="left">
+  <a href="https://www.st.com/content/st_com/en/stm32-mcu-developer-zone.html" target="_blank" rel="noreferrer" title="STM32">
+    <img src="https://avatars.githubusercontent.com/u/94375000?v=4" width="36" height="36" alt="STM32" />
   </a>
 </p>
 
