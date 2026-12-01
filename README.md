@@ -146,6 +146,22 @@ My name is Alberto (₿erto) Septien. Full Stack Señor Developer | Photographer
   </a>
 </p>
 
+### Hosting & Self-Hosting
+<p align="left">
+  <a href="https://www.hostinger.com/" target="_blank" rel="noreferrer" title="Hostinger">
+    <img src="https://avatars.githubusercontent.com/u/2630767?v=4" width="36" height="36" alt="Hostinger" />
+  </a>
+  <a href="https://httpd.apache.org/" target="_blank" rel="noreferrer" title="Apache HTTP Server">
+    <img src="https://httpd.apache.org/images/httpd_leaf_180.png" width="36" height="36" alt="Apache HTTP Server" />
+  </a>
+  <a href="https://www.debian.org/" target="_blank" rel="noreferrer" title="Debian">
+    <img src="https://www.debian.org/logos/openlogo-nd.svg" height="36" alt="Debian" />
+  </a>
+  <a href="https://ubuntu.com/server" target="_blank" rel="noreferrer" title="Ubuntu Server">
+    <img src="https://assets.ubuntu.com/v1/f38b9c7e-COF%20apple-touch-icon.png" width="36" height="36" alt="Ubuntu Server" />
+  </a>
+</p>
+
 ### Embedded & Edge Compute
 <p align="left">
   <a href="https://www.st.com/content/st_com/en/stm32-mcu-developer-zone.html" target="_blank" rel="noreferrer" title="STM32">
@@ -153,6 +169,9 @@ My name is Alberto (₿erto) Septien. Full Stack Señor Developer | Photographer
   </a>
   <a href="https://ardupilot.org/" target="_blank" rel="noreferrer" title="ArduPilot">
     <img src="https://ardupilot.org/icon.png" width="36" height="36" alt="ArduPilot" />
+  </a>
+  <a href="https://developer.nvidia.com/embedded-computing" target="_blank" rel="noreferrer" title="NVIDIA Jetson">
+    <img src="https://www.jetson-ai-lab.com/images/icons/nvidia-logo.png" width="36" height="36" alt="NVIDIA Jetson" />
   </a>
 </p>
 
