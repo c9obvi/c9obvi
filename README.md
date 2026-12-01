@@ -156,7 +156,7 @@ My name is Alberto (₿erto) Septien. Full Stack Señor Developer | Photographer
   </a>
 </p>
 
-A6
+ASICs
 
 ### RF & Mesh Networking
 <p align="left">
