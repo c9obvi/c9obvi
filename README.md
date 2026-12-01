@@ -1,6 +1,6 @@
 <!--![](https://slackmojis.com/emojis/7160-spiderman_pointing/download)-->
 ![](https://slackmojis.com/emojis/16496-ironman/download)
-My name is Alberto (₿erto) Septien. Full Stack Señor (not senior) Dev | Photographer | Technologist 
+My name is Alberto (₿erto) Septien. Full Stack Señor Developer | Photographer | Technologist 
 
 🌍  I'm based in San Diego, California <br> 
 🧠  Currently a full stack app and web app dev, emphasis on backend <br> 
@@ -64,6 +64,9 @@ My name is Alberto (₿erto) Septien. Full Stack Señor (not senior) Dev | Photo
   </a>
   <a href="https://www.deepseek.com/" target="_blank" rel="noreferrer" title="DeepSeek">
     <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/deepseek-color.svg" width="36" height="36" alt="DeepSeek" />
+  </a>
+  <a href="https://ai.google.dev/gemini-api/docs" target="_blank" rel="noreferrer" title="Gemini">
+    <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/gemini-color.svg" width="36" height="36" alt="Gemini" />
   </a>
   <!-- Add more AI-related icons here if desired -->
 </p>
@@ -130,17 +133,44 @@ My name is Alberto (₿erto) Septien. Full Stack Señor (not senior) Dev | Photo
   </a>
 </p>
 
-### DevOps / CI/CD
+### Cloud & DevOps
 <p align="left">
   <a href="https://www.harness.io/" target="_blank" rel="noreferrer" title="Harness">
     <img src="https://cdn.prod.website-files.com/6222ca42ea87e1bd1aa1d10c/62245acc1b2f1040941f0d8f_webclip.png" width="36" height="36" alt="Harness" />
   </a>
+  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer" title="AWS">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/aws-brand-color.png" />
+      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/aws-brand-color.png" width="64" alt="AWS" />
+    </picture>
+  </a>
 </p>
 
-### Embedded
+### Embedded & Edge Compute
 <p align="left">
   <a href="https://www.st.com/content/st_com/en/stm32-mcu-developer-zone.html" target="_blank" rel="noreferrer" title="STM32">
     <img src="https://avatars.githubusercontent.com/u/94375000?v=4" width="36" height="36" alt="STM32" />
+  </a>
+  <a href="https://ardupilot.org/" target="_blank" rel="noreferrer" title="ArduPilot">
+    <img src="https://ardupilot.org/icon.png" width="36" height="36" alt="ArduPilot" />
+  </a>
+</p>
+
+A6
+
+### RF & Mesh Networking
+<p align="left">
+  <a href="https://meshtastic.org/" target="_blank" rel="noreferrer" title="Meshtastic">
+    <img src="https://meshtastic.org/img/logo.svg" width="36" height="36" alt="Meshtastic" />
+  </a>
+  <a href="https://meshcore.io/" target="_blank" rel="noreferrer" title="MeshCore">
+    <img src="https://meshcore.io/apple-touch-icon.png" width="36" height="36" alt="MeshCore" />
+  </a>
+  <a href="https://www.semtech.com/lora" target="_blank" rel="noreferrer" title="LoRa">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.semtech.com/uploads/page-header/icons/LORA_LOGO.png" />
+      <img src="https://www.semtech.com/uploads/company/company-logo-lora.png" height="34" alt="LoRa" />
+    </picture>
   </a>
 </p>
 
@@ -193,6 +223,12 @@ My name is Alberto (₿erto) Septien. Full Stack Señor (not senior) Dev | Photo
   </a>
   <a href="https://www.blender.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/blender-colored.svg" width="36" height="36" alt="Blender" />
+  </a>
+  <a href="https://cursor.com/" target="_blank" rel="noreferrer" title="Cursor">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cursor.com/marketing-static/favicon.svg" />
+      <img src="https://cursor.com/marketing-static/favicon-light.svg" width="36" height="36" alt="Cursor" />
+    </picture>
   </a>
 </p>
 
